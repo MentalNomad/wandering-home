@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<defs><g id="bus" stroke="#153b3f" stroke-width="2.5" stroke-linejoin="round">
+<path d="M6 57V20Q6 10 15 10H70L108 26Q114 29 114 37V72L52 78Z"/>
+<path d="M52 78V35Q52 24 62 24H104M9 14 54 31M6 48 52 67H114" fill="none"/>
+<path fill="#183f43" d="M11 21 46 35V53L11 38ZM59 39H108V57H59Z"/>
+<path stroke="#f8edcd" d="M23 25V43M36 31V48M82 39V57M72 32H95"/>
+<g fill="#153b3f"><ellipse cx="19" cy="61" rx="5" ry="8"/><ellipse cx="42" cy="72" rx="5" ry="8"/><path d="M96 73v5h8v-6"/></g>
+<path stroke="#fff0ca" stroke-width="4" d="M59 63h8m33 0h8"/></g></defs>
+<circle cx="90" cy="88" r="77" fill="#dbe6dc"/>
+<path d="M10 95 162 159M24 67 177 132" stroke="#60817d" stroke-width="2" stroke-dasharray="12 5"/>
+<use href="#bus" transform="translate(11 30) scale(.79)" fill="#83b0aa"/>
+<use href="#bus" transform="translate(54 61) scale(1.04)" fill="#e57940"/></svg>
